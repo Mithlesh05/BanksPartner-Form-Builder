@@ -1,0 +1,46 @@
+.export-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+}
+
+.export-format {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.format-chip {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.format-chip.active {
+  border-color: var(--navy);
+  background: var(--navy-light);
+}
+
+.format-chip input {
+  accent-color: var(--navy);
+}
+
+.export-custom {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.export-custom span {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
